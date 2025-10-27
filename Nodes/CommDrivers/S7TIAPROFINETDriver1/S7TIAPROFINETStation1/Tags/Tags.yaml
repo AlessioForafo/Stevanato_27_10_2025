@@ -1,0 +1,675 @@
+Name: Tags
+Type: FolderType
+Children:
+- Name: PLC_1
+  Id: g=a28acde351e0f533f93c245a047e4811
+  Type: TagStructure
+  DataType: Structure
+  Value: 
+   {
+    "Type": 22,
+    "Body": {
+     "TypeId": {
+      "IdType": 0,
+      "Id": 0,
+      "Namespace": -1
+     },
+     "Body":    {}
+    }
+   }
+  Children:
+  - Name: DB_210_HMI
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: Abilitazioni
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: Operatore01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Abilitazioni.Operatore01"
+      - Name: Lotto01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Abilitazioni.Lotto01"
+      - Name: Matricole01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Abilitazioni.Matricole01"
+    - Name: Comandi
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: ResetAllarmi
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Comandi.ResetAllarmi"
+    - Name: Lista IO
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: I0
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.I0"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: I1
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.I1"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: I2
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.I2"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: I3
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.I3"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: Q0
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.Q0"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: Q1
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.Q1"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: Q2
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.Q2"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+      - Name: Q3
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Lista IO.Q3"
+        - Name: StartArrayIndex
+          Type: BaseDataVariableType
+          DataType: UInt32
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [0]
+    - Name: StatoCicli
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: StandbyForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.StandbyForno01"
+      - Name: ControlliPerCicloForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.ControlliPerCicloForno01"
+      - Name: PreparazionePerCicloForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.PreparazionePerCicloForno01"
+      - Name: RiscaldamentoForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.RiscaldamentoForno01"
+      - Name: MantenimentoForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.MantenimentoForno01"
+      - Name: RaffreddamentoForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.RaffreddamentoForno01"
+      - Name: ConclusioneForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.ConclusioneForno01"
+      - Name: ControlliNonOkForno01
+        Type: S7TiaProfinetTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.ControlliNonOkForno01"
+      - Name: StatoForno01
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.StatoCicli.StatoForno01"
+    - Name: Temperatura
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: 'Forno01-Sonda01'
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Temperatura.Forno01-Sonda01"
+      - Name: 'Forno01-Sonda02'
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Temperatura.Forno01-Sonda02"
+      - Name: AttualeForno01
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Temperatura.AttualeForno01"
+      - Name: BassaForno01
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Temperatura.BassaForno01"
+      - Name: 'Forno02-Sonda01'
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Temperatura.Forno02-Sonda01"
+      - Name: 'Forno02-Sonda02'
+        Type: S7TiaProfinetTag
+        DataType: Int16
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Temperatura.Forno02-Sonda02"
+    - Name: Tempi
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: FiltroFinecorsa
+        Type: S7TiaProfinetTag
+        DataType: Duration
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Tempi.FiltroFinecorsa"
+        - Name: Encoding
+          Type: BaseDataVariableType
+          DataType: ns=10;Encoding
+      - Name: SalitaRaffreddamento01
+        Type: S7TiaProfinetTag
+        DataType: Duration
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Tempi.SalitaRaffreddamento01"
+        - Name: Encoding
+          Type: BaseDataVariableType
+          DataType: ns=10;Encoding
+      - Name: TimeoutDiscesa
+        Type: S7TiaProfinetTag
+        DataType: Duration
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Tempi.TimeoutDiscesa"
+        - Name: Encoding
+          Type: BaseDataVariableType
+          DataType: ns=10;Encoding
+      - Name: TimeoutSalita
+        Type: S7TiaProfinetTag
+        DataType: Duration
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "PLC_1.Blocks.DB_210_HMI.Tempi.TimeoutSalita"
+        - Name: Encoding
+          Type: BaseDataVariableType
+          DataType: ns=10;Encoding
+  - Name: T000
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: ST
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T000.ST"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: PT
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T000.PT"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: ET
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T000.ET"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: RU
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T000.RU"
+    - Name: IN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T000.IN"
+    - Name: Q
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T000.Q"
+  - Name: T001
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: ST
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T001.ST"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: PT
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T001.PT"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: ET
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T001.ET"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: RU
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T001.RU"
+    - Name: IN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T001.IN"
+    - Name: Q
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T001.Q"
+  - Name: T002
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: ST
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T002.ST"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: PT
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T002.PT"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: ET
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T002.ET"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: ns=10;Encoding
+    - Name: RU
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T002.RU"
+    - Name: IN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T002.IN"
+    - Name: Q
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.T002.Q"
