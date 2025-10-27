@@ -98,10 +98,10 @@ Project:
    Module: FTOptix.CODESYS.Net
    Version: 2.0
  Statistics:
-  TotalNodeCount: 4098
-  Objects: 213
+  TotalNodeCount: 4102
+  Objects: 214
   ObjectTypes: 9
-  Variables: 3873
+  Variables: 3876
   VariableTypes: 0
   DataTypes: 0
   Methods: 3
